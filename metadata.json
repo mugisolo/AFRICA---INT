@@ -1,0 +1,7 @@
+{
+  "name": "AFRICA-INT",
+  "description": "Strategic Digital Forensics & OSINT Platform for Sub-Saharan Africa. Features political dynamics, conflict monitoring, and deep financial intelligence tracking.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
